@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797372054162,
+      "tag": "0000_create_beshtail_community_platform",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797372419654,
+      "tag": "0001_allow_secure_report_confirmations",
+      "breakpoints": true
+    }
+  ]
+}
